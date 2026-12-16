@@ -1,0 +1,20 @@
+# Files in this folder that must NOT be served on the website.
+.git
+.gitignore
+.assetsignore
+.wrangler
+node_modules
+wrangler.jsonc
+README.md
+
+# Local scripts and Windows/OneDrive files: never publish
+*.bat
+*.ps1
+*.cmd
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Tests and archives: never publish
+tests
+*.zip
